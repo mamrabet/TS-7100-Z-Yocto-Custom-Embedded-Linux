@@ -1,0 +1,1 @@
+part / --source rootfs --ondisk sda --fstype=ext4 --label yocto-root --align 4096

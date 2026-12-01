@@ -1,0 +1,10 @@
+[Unit]
+Description=TS-7100-Z Yocto LCD Demo
+After=systemd-user-sessions.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/yocto-lcd
+
+[Install]
+WantedBy=multi-user.target
